@@ -1,16 +1,18 @@
-## Hi there 👋
+# Paxton Sawh
 
-<!--
-**paxtonsawh/paxtonsawh** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+BBA Information Technology Management student at Boise State University, expected Spring 2028.
 
-Here are some ideas to get you started:
+I am interested in business technology, data dashboards, process automation, and AI-assisted tools. My current focus is preparing for Summer 2027 internships in IT, data, operations, and business systems.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tools and skills
+
+- Excel and Power BI
+- Python and SQL fundamentals
+- Microsoft 365
+- Process documentation
+- Workflow and data-accuracy checks
+- Claude Code and AI-assisted development
+
+Selected projects are pinned below. Some client and team work remains private.
+
+[Connect with me on LinkedIn](https://www.linkedin.com/in/paxton-sawh-6a093937a)
